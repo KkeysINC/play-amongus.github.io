@@ -201,8 +201,8 @@
       setProgress(0.1);
 
       const scaffolding = new Scaffolding.Scaffolding();
-      scaffolding.width = 960;
-      scaffolding.height = 720;
+      scaffolding.width = 650;
+      scaffolding.height = 320;
       scaffolding.resizeMode = "preserve-ratio";
       scaffolding.editableLists = false;
       scaffolding.usePackagedRuntime = true;
@@ -310,7 +310,6 @@
       await scaffolding.loadProject(projectData);
       setProgress(1);
       loadingScreen.hidden = true;
-      highQualityPen: true;
       if (true) {
         scaffolding.start();
       } else {
