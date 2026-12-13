@@ -173,7 +173,7 @@
     </details>
   </div>
 
-  <script src="script.js"></script>
+   <script src="script.js"></script>
   <script>
     const appElement = document.getElementById('app');
     const launchScreen = document.getElementById('launch');
@@ -201,11 +201,9 @@
       setProgress(0.1);
 
       const scaffolding = new Scaffolding.Scaffolding();
- const scaffolding = new Scaffolding.Scaffolding();
-scaffolding.width = 430;
-scaffolding.height = 360;
-scaffolding.resizeMode = "preserve-ratio";
-
+      scaffolding.width = 650;
+      scaffolding.height = 320;
+      scaffolding.resizeMode = "preserve-ratio";
       scaffolding.editableLists = false;
       scaffolding.usePackagedRuntime = true;
       scaffolding.setup();
